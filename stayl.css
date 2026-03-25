@@ -1,0 +1,367 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.widz4444{
+    width: 1500px;
+    margin: auto;
+}
+.orqafonkok{
+    background-color: blue;
+    padding: 20px;
+
+    
+}
+.qoraorqa{
+    width: 400px;
+    height: 800px;
+    background-color: black;
+    padding: 50px;
+}
+ul{
+    width: 1200px;
+    height: 800px;
+    background-color: #8491A0;
+    display: flex;
+    justify-content: end;
+    padding: 50px;
+    gap: 30px;
+    
+}
+ul a{
+    color: aliceblue;
+    position: relative;
+    z-index: 1;
+}
+nav{
+    display: flex;
+    
+}
+.posishn{
+    position: relative;
+    top: 20px;
+    right: 47px;
+}
+.posishnikki{
+    position: absolute;
+    padding-top: 150px;
+    font-size: 50px;
+    color: aliceblue;
+}
+.posishnuch{
+    position: absolute;
+    top: 550px;
+    right: 360px;
+    color: aliceblue;
+}
+.rangseri{
+    color: #8491A0;
+    padding-top: 40px;
+    padding-left: 60px;
+}
+.razmerfont{
+    font-size: 55px;
+    color: aliceblue;
+    padding-left: 50px;
+}
+.razmerikki{
+    color: #8491A0;
+    font-size: 117px;
+}
+.rangyashil{
+    color: #3CC74E;
+}
+.rangoq{
+    color: aliceblue;
+}
+.birbox{
+    width: 416px;
+    height: 247px;
+}
+.orqqaaqora{
+    width: 100%;
+    height: 515px;
+    background-color: black;
+}
+.fontkichkinaa{
+    font-size: 16px;
+    color: #8491A0;
+}
+.rangkok{
+    color: blue;
+}
+.rangred{
+    color: red;
+}
+.otaboxx{
+    display: flex;
+    justify-content: space-around;
+}
+.pushtirangota{
+    width: 100%;
+    height: 600px;
+    background-color: #FFF3E4;
+    display: flex;
+    justify-content: space-between;
+}
+.font55{
+    font-size: 55px;
+    padding-top: 100px;
+    padding-left: 200px;
+}
+.font18{
+    font-size: 18px;
+    padding-left: 200px;
+    padding-top: 20px;
+}
+.padding200{
+    padding-left: 200px;
+    padding-top: 100px;
+    
+}
+.orqafonqora{
+    width: 100%;
+    height: 604px;
+    background-color: black;
+    display: flex;
+    padding: 100px;
+    gap: 100px;
+}
+.oqsayz{
+    color: aliceblue;
+    font-size: 55px;
+}
+.oqkichkina{
+    color: aliceblue;
+}
+.oqota{
+    width: 300px;
+}
+.boxikki{
+    width: 370px;
+    color: aliceblue;
+}
+.wwww{
+    display: flex;
+    gap: 30px;
+}
+.orqauchqora{
+    background-color: black;
+    height: 140px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.borderrrr{
+    border: 2px solid gray;
+    padding: 50px;
+    padding-left: 136px;
+    padding-right: 150px;
+}
+.heyd2200{
+    width: 100%;
+    height: 2000px;
+    background-color: black;
+    padding-top: 100px;
+    padding-left: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.oqfontt{
+    color: aliceblue;
+    padding-top: 20px;
+    padding-left: 30px;
+}
+.ramwith{
+    width: 636px;
+    background-color: #181823;
+    color: aliceblue;
+    padding-bottom: 30px;
+    
+}
+.lefttaxt{
+    padding-left: 30px;
+    padding-top: 20px;
+}
+.bokkichkkkkina{
+    border: 1px solid #5221E6;
+    padding: 20px;
+    color: #FFF3E4;
+    
+}
+.textcentr{
+    text-align: center;
+}
+.orqafonpushttti{
+    width: 100%;
+    height: 600px;
+    background-color: pink;
+}
+.font22{
+    font-size: 55px;
+}
+.orqafonqorauchh{
+    width: 100%;
+    height: 3548px;
+    background-color: black;
+}
+.fontoqqqqqq{
+    font-size: 55px;
+    color: #ffffff;
+    padding-top: 50px;
+    padding-left: 100px;
+}
+.font18pp{
+    font-size: 18px;
+    color: #ffffff;
+    padding-top: 30px;
+    padding-left: 100px;
+}
+.senter{
+    display: flex;
+    margin: auto;
+}
+.oqcentr{
+    color: aliceblue;
+    text-align: center;
+    font-size: 24px;
+}
+.ccborder1{
+    width: 636px;
+    height: 790px;
+    border: 1px solid gray;
+}
+.kichikgre{
+    color: gray;
+    font-size: 18px;
+    padding-left: 50px;
+}
+.greinput{
+    color: gray;
+    background-color: black;
+    width: 200px;
+    height: 30px;
+    margin-left: 40px;
+    padding-left: 10px;
+}
+.displxxx{
+    display: flex;
+    padding-top: 100px;
+    gap: 100px;
+}
+.qorabesh{
+    background-color: black;
+    width: 100%;
+    height: 959px;
+}
+.font55oq{
+    font-size: 55px;
+    color: #ffffff;
+    padding-left: 120px;
+    padding-top: 100px;
+}
+.greeeleft{
+    color: gray;
+    font-size: 18px;
+    padding-left: 120px;
+}
+.kokspan{
+    background-color: blue;
+    padding: 20px;
+    color: #FFF3E4;
+}
+.margnkok{
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-left: 120px;
+}
+.borderkok{
+    padding: 20px;
+    color: #FFF3E4;
+    border: 1px solid blue;
+}
+.ddddddd{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 70px;
+}
+.inputotaaa{
+    width: 100%;
+    height: 731px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+}
+.greyyy{
+    color: gray;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.font55oqikki{
+    font-size: 55px;
+    color: #ffffff;
+
+}
+.ranggre{
+    color: rgb(255, 255, 255);
+}
+.llll{
+    width: 526px;
+    height: 50px;
+    background-color: #181823;
+    color: #FFF3E4;
+    font-size: 25px;
+}
+.llll1{
+    width: 526px;
+    height: 82px;
+    background-color: #181823;
+    color: #ffffff;
+    font-size: 25px;
+}
+.ccc11{
+    background-color: #5221E6;
+    padding: 50px;
+    color: #ffffff;
+    font-size: 23px;
+    padding-left: 190px;
+    padding-right: 190px;
+}
+.ohiriota{
+    background-color: #181823;
+    width: 100%;
+    height: 422px;
+    padding: 50px;
+}
+.dis99{
+    display: flex;
+    gap: 10px;
+}
+.aaaa11{
+    display: flex;
+    gap: 200px;
+    font-size: 23px;
+
+}
+a{
+    color: aliceblue;
+}
+.diss3222{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 200px;
+}
+.ohiriii{
+    font-size: 16px;
+    color: gray;
+    margin-top: 100px;
+    margin-left: 40px;
+}
